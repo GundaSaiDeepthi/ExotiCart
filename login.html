@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Login | ExotiCart</title>
+    <link rel="stylesheet" href="loginsignup.css"/>
+    <script>
+        function validateform(){
+            var name = document.myform.uname.value;
+            var password = document.myform.pswd.value;
+
+            if(name == null || name == ""){
+                alert("Name can't be blank");
+                return false;
+            }
+            else if(password.length < 6){
+                alert("Password must be at least 6 characters long.");
+                return false;
+            }
+            return true; // allow submission
+        }
+    </script>
+</head>
+<body id="login">
+
+    <!-- Page title on top -->
+    <h1 class="page-title">Login To ExotiCart</h1>
+
+    <form name="myform" method="get" action="index.html" onsubmit="return validateform()">
+        <label><b>UserName:</b></label>
+        <input type="text" name="uname" id="luname"><br><br>
+        
+        <label><b>Password:</b></label>
+        <input type="password" name="pswd" id="lpswd"><br><br>
+        
+        <input type="submit" value="SUBMIT">
+        <h4>Don't have an account?</h4>
+        <a href="signup.html">Sign Up</a>
+    </form>
+
+</body>
+</html>

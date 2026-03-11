@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ExotiCart – Taste the Rare</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header>
+    <div class="tagline">
+      <h1>ExotiCart – Taste the Rare</h1>
+    </div>
+
+    <div class="header-center">
+      <input type="text" id="search" placeholder="Search fruits..." onkeyup="filterFruits()">
+    </div>
+
+    <div class="header-right">
+      <div class="cart" onclick="toggleCart()">🛒 Cart (0)</div>
+      <a href="login.html" class="auth-link">Login/SignUp</a>
+      
+    </div>
+  </header>
+
+  <!-- PRODUCTS -->
+  <section class="products">
+    <h2>Exotic Fruits & Berries</h2>
+    <div class="product-grid" id="productGrid">
+      <div class="product"><img src="images/acai.jpg"><h3>Acai</h3><p>₹499 / kg</p><button onclick="addToCart('Acai',499)">Add to Cart</button></div>
+      <div class="product"><img src="images/Ackee.jpg"><h3>Ackee</h3><p>₹450 / kg</p><button onclick="addToCart('Ackee',450)">Add to Cart</button></div>
+      <div class="product"><img src="images/bael.jpg"><h3>Bael</h3><p>₹399 / kg</p><button onclick="addToCart('Bael',399)">Add to Cart</button></div>
+      <div class="product"><img src="images/blueberries.jpg"><h3>Blueberries</h3><p>₹420 / kg</p><button onclick="addToCart('Blueberries',420)">Add to Cart</button></div>
+      <div class="product"><img src="images/camu-camu-fruit.jpg"><h3>Camu-camu</h3><p>₹610 / kg</p><button onclick="addToCart('Camu-camu',610)">Add to Cart</button></div>
+      <div class="product"><img src="images/chayote.png"><h3>Chayote</h3><p>₹250 / kg</p><button onclick="addToCart('Chayote',250)">Add to Cart</button></div>
+      <div class="product"><img src="images/cherry.jpg"><h3>Cherry</h3><p>₹700 / kg</p><button onclick="addToCart('Cherry',700)">Add to Cart</button></div>
+      <div class="product"><img src="images/cranberry.jpeg"><h3>Cranberry</h3><p>₹350 / kg</p><button onclick="addToCart('Cranberry',350)">Add to Cart</button></div>
+      <div class="product"><img src="images/dragonfruit.png"><h3>Dragon Fruit</h3><p>₹400 / kg</p><button onclick="addToCart('Dragon Fruit',400)">Add to Cart</button></div>
+      <div class="product"><img src="images/elderberries.jpg"><h3>Elderberries</h3><p>₹520 / kg</p><button onclick="addToCart('Elderberries',520)">Add to Cart</button></div>
+      <div class="product"><img src="images/goji-berry-fruit.jpg"><h3>Goji Berries</h3><p>₹350 / kg</p><button onclick="addToCart('Goji Berries',350)">Add to Cart</button></div>
+      <div class="product"><img src="images/goldenberry.jpg"><h3>Golden Berries</h3><p>₹420 / kg</p><button onclick="addToCart('Golden Berries',420)">Add to Cart</button></div>
+      <div class="product"><img src="images/Indianblack.jpg"><h3>Indian Blackberries</h3><p>₹650 / kg</p><button onclick="addToCart('Indian Blackberries',650)">Add to Cart</button></div>
+      <div class="product"><img src="images/jaboticaba.png"><h3>Jabuticaba</h3><p>₹1200 / kg</p><button onclick="addToCart('Jabuticaba',1200)">Add to Cart</button></div>
+      <div class="product"><img src="images/kiwano.jpg"><h3>Kiwano</h3><p>₹380 / kg</p><button onclick="addToCart('Kiwano',380)">Add to Cart</button></div>
+      <div class="product"><img src="images/kiwi.jpg"><h3>Kiwi</h3><p>₹900 / kg</p><button onclick="addToCart('Kiwi',900)">Add to Cart</button></div>
+      <div class="product"><img src="images/lingonberries.jpg"><h3>Lingon Berries</h3><p>₹450 / kg</p><button onclick="addToCart('Lingon Berries',450)">Add to Cart</button></div>
+      <div class="product"><img src="images/longan.jpg"><h3>Longan</h3><p>₹360 / kg</p><button onclick="addToCart('Longan',360)">Add to Cart</button></div>
+      <div class="product"><img src="images/lychee.jpg"><h3>Lychee</h3><p>₹300 / kg</p><button onclick="addToCart('Lychee',300)">Add to Cart</button></div>
+      <div class="product"><img src="images/mangosteen.png"><h3>Mangosteen</h3><p>₹350 / kg</p><button onclick="addToCart('Mangosteen',350)">Add to Cart</button></div>
+      <div class="product"><img src="images/mulberry.jpg"><h3>Mulberry</h3><p>₹300 / kg</p><button onclick="addToCart('Mulberry',300)">Add to Cart</button></div>
+      <div class="product"><img src="images/passion.jpg"><h3>Passion Fruit</h3><p>₹320 / kg</p><button onclick="addToCart('Passion Fruit',320)">Add to Cart</button></div>
+      <div class="product"><img src="images/peach.jpg"><h3>Peach</h3><p>₹320 / kg</p><button onclick="addToCart('Peach',320)">Add to Cart</button></div>
+      <div class="product"><img src="images/rambutan.jpg"><h3>Rambutan</h3><p>₹550 / kg</p><button onclick="addToCart('Rambutan',550)">Add to Cart</button></div>
+      <div class="product"><img src="images/raspberries.jpg"><h3>Raspberries</h3><p>₹400 / kg</p><button onclick="addToCart('Raspberries',400)">Add to Cart</button></div>
+      <div class="product"><img src="images/seabuckthron.jpg"><h3>Sea Buckthorn</h3><p>₹360 / kg</p><button onclick="addToCart('Sea Buckthorn',360)">Add to Cart</button></div>
+      <div class="product"><img src="images/soursop.jpg"><h3>Soursop</h3><p>₹370 / 100g</p><button onclick="addToCart('Soursop',370)">Add to Cart</button></div>
+      <div class="product"><img src="images/starfruit.jpg"><h3>Starfruit</h3><p>₹360 / kg</p><button onclick="addToCart('Starfruit',360)">Add to Cart</button></div>
+      <div class="product"><img src="images/strawberries.jpg"><h3>Strawberries</h3><p>₹360 / kg</p><button onclick="addToCart('Strawberries',360)">Add to Cart</button></div>
+      <div class="product"><img src="images/tamarillo.jpg"><h3>Tamarillo</h3><p>₹280 / kg</p><button onclick="addToCart('Tamarillo',280)">Add to Cart</button></div>
+    </div>
+  </section>
+
+  <!-- CART MODAL -->
+  <div id="cartModal" class="cart-modal">
+    <div class="cart-content">
+      <span class="close" onclick="toggleCart()">&times;</span>
+      <h2>Your Cart</h2>
+      <ul id="cartItems"></ul>
+      <h3>Total: ₹ <span id="cartTotal">0</span></h3>
+    </div>
+  </div>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>📞 Contact: +91 98765 43210 | ✉️ Email: support@exoticart.com</p>
+    <p>&copy; 2025 ExotiCart – Taste the Rare</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

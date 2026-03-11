@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Sign Up | ExotiCart</title>
+    <link rel="stylesheet" href="loginsignup.css"/>
+    <script>
+        function validate() {
+            var n = f.uname.value;
+            var v = new RegExp("^[a-zA-Z][a-zA-Z]+$");
+            var p = f.pswd.value;
+            var p1 = f.pswd1.value;
+            var ph = f.phno.value;
+            var a = f.email.value;
+            var a1 = a.indexOf("@");
+            var dot = a.indexOf(".");
+
+            if(!n.match(v)) {
+                alert("Name should be characters only");
+                return false;
+            }
+            if(n.length < 6) {
+                alert("Name should be greater than 6 characters");
+                return false;
+            }
+            if(p.length < 6) {
+                alert("Password should be at least 6 characters");
+                return false;
+            }
+            if(p != p1) {
+                alert("Both passwords not matching");
+                return false;
+            }
+            if(ph.length != 10) {
+                alert("Phone number should be exactly 10 characters");
+                return false;
+            }
+            if(a1 < 1 || dot < a1 + 2 || (dot + 2) > a.length) {
+                alert("Invalid email");
+                return false;
+            }
+
+            // If all validations pass
+            alert("Sign Up Successful!");
+            window.location.href = "login.html"; // redirect to login page
+            return false; // prevent default submission
+        }
+    </script>
+</head>
+
+<body id="register">
+
+    <!-- Page title on top -->
+    <h1 class="page-title">SignUp To ExotiCart</h1>
+
+    <form name="f" onsubmit="return validate()">
+        <label><b>UserName:</b></label>
+        <input type="text" name="uname"><br><br>
+
+        <label><b>Enter Password:</b></label>
+        <input type="password" name="pswd"><br><br>
+
+        <label><b>Confirm Password:</b></label>
+        <input type="password" name="pswd1"><br><br>
+
+        <label><b>Email:</b></label>
+        <input type="email" name="email"><br><br>
+
+        <label><b>Phone Number:</b></label>
+        <input type="number" name="phno"><br><br>
+
+        <label><b>Address:</b></label><br>
+        <textarea placeholder="Enter your address"></textarea><br><br>
+
+        <label><b>Gender:</b></label><br>
+        <label>
+  <input type="radio" name="gender" value="Male"> Male
+</label>
+<label>
+  <input type="radio" name="gender" value="Female"> Female
+</label><br><br>
+
+        <label><b>Date of Birth:</b></label><br>
+        <input type="date"><br><br>
+
+        <input type="submit" value="Sign Up">
+    </form>
+
+</body>
+</html>
